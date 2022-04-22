@@ -12,7 +12,7 @@
 }
 ```json
 - `Response` body
-```
+```json
 {
    "subjectList":{
        "subject":{
@@ -33,7 +33,7 @@
         },
    }
 }
-```
+```json
 - Note #1: This is just dummy data
 - Note #2: SubjectList can hold a different number of subjects
 - Note #3: data types: int and string
