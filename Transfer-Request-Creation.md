@@ -17,19 +17,19 @@
 {
    "subjectList":{
        "subject":{
-           "subjectId": 1,
+           "subjected": "123",
            "subjectName": "SubjectName",
         },
        "subject":{
-           "subjectId": 2,
+           "subjectId": "123",
            "subjectName": "SubjectName",
         },
        "subject":{
-           "subjectId": 3,
+           "subjectId": "123",
            "subjectName": "SubjectName",
         },
        "subject":{
-           "subjectId": 4,
+           "subjectId": "123",
            "subjectName": "SubjectName",
         },
    }
@@ -37,4 +37,4 @@
 ```
 - Note #1: This is just dummy data
 - Note #2: SubjectList can hold a different number of subjects
-- Note #3: data types: int and string
+- Note #3: data types: string
