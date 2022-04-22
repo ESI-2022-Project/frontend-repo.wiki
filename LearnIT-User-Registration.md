@@ -16,12 +16,16 @@
 #### 200: `Response` body
 
 ```json
+{
   "studentId": "11112222"
+}
 ```
 #### 404: `Response` body
 
 ```json
+{
  "error": "user not found"
+}
 ```
 - Note #1: This is just dummy data
 - Note #2: data types: string
