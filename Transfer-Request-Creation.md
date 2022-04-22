@@ -4,14 +4,16 @@
 ## Get Request
 - API URL: 'api/v1/course/transfer/'
 
-- `Request` body
+#### `Request` body
 ```json
 {
    "courseId": 1,
    "courseName": "CourseName",
 }
 ```json
-- `Response` body
+
+#### `Response` body
+
 ```json
 {
    "subjectList":{
