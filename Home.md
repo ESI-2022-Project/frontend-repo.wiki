@@ -3,11 +3,11 @@
 - API URL: ''
 
 - `Request` body
-```
+```json
 
 ```
 - `Response` body
-```
+```json
 
 ```
 - Note: This is just dummy data
