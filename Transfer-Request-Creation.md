@@ -2,13 +2,12 @@
 - After course completion, the student wants to create a transfer request to get credits
 
 ## Get Request
-- API URL: 'api/v1/course/transfer/'
+- API URL: ```api/v1/course/transfer/{id}```
 
 #### `Request` body
 ```json
 {
    "courseId": 1,
-   "courseName": "CourseName",
 }
 ```
 
