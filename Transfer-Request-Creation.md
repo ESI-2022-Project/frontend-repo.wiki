@@ -5,7 +5,7 @@
 - API URL: ```api/v1/course/transfer/{id}```
 
 #### `Request` body
-```json
+```
 {
    "courseId": 1,
 }
@@ -13,7 +13,7 @@
 
 #### `Response` body
 
-```json
+```
 {
    "subjectList":{
        "subject":{
